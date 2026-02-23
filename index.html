@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    
+    <link rel="stylesheet" href="src/styles/index.css">
+    
+    <title>Seu Site, Sua Cara</title>
+    <!-- FAVICON -->
+<link rel="icon" href="src/assets/logo-site.jpg" type="image/png" sizes="32x32">
+
+<!-- META DESCRIPTION -->
+<meta name="description" content="Criação de sites profissionais, landing pages e soluções digitais personalizadas. Desenvolvemos presença digital estratégica para marcas, profissionais e negócios. Solicite seu projeto.">
+
+<!-- SCHEMA MARKUP (SEO PROFISSIONAL) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Seu Site, Sua Cara",
+  "url": "https://www.seusitesuacara.com",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.seusitesuacara.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8948111503282096" crossorigin="anonymous"></script>
+
+<!-- AOS (animações ao rolar a página) -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX72Y2BHT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6TX72Y2BHT');
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Botão flutuante do WhatsApp -->
+<a id="btn-whatsapp-flutuante" 
+   href="https://wa.me/5511971128269?text=Ol%C3%A1!%20Quero%20Solicitar%20um%20Or%C3%A7amento."
+   target="_blank" 
+   class="whatsapp-flutuante"
+   onclick="gtag('event', 'lead_whatsapp', { 'lead_type': 'flutuante' });">
+  
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+       alt="whatsapp" 
+       style="width: 24px; margin-right: 8px;">
+  
+  Solicite seu orçamento!
+</a>
+
+    <!--Cabeçalho-->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm" style="background:#e9dcc4;">
+            <div class="container">
+
+                <!-- LOGO -->
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;">
+                    <img src="src/assets/logo-site.jpg" alt="logo" width="35" height="35" class="me-2 rounded">
+                    Seu site, sua cara
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHeader">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuHeader">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html" style="color:#4a3b2a;">Início</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#pacotes" style="color:#4a3b2a;">Pacotes</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#cardapio" style="color:#4a3b2a;">Cardápio Digital</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="portfolio.html" style="color:#4a3b2a;">Portfólio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="materiais.html" style="color:#4a3b2a;">Materiais</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#contato" style="color:#4a3b2a;">Contato</a>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center ms-3">
+                            <a href="https://www.instagram.com/seusitesuacara.digital?igsh=MWNpaWUzcmFoMXJwcQ%3D%3D&utm_source=qr" target="_blank" class="nav-link" style="font-size:24px; color:#2d2318;">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Botão WhatsApp -->
+                    <a href="https://wa.me/5511971128269" target="_blank" class="btn ms-3"
+                       style="background:#4a3b2a; color:#fff; border-radius:10px;">
+                       WhatsApp
+                    </a>
+
+                </div>
+            </div>
+        </nav>
+
+<!-- ================= HERO ================= -->
+<section class="py-5 hero-bg">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- TEXTO -->
+      <div class="col-md-6 text-center text-md-start">
+        <h1 class="hero-title">Sites profissionais que vendem por você</h1>
+        <p class="hero-subtitle mt-3">
+          Planos mensais com manutenção incluída, design exclusivo e foco total em conversão.
+        </p>
+
+        <div class="mt-4">
+          <a href="#pacotes" class="btn btn-dark btn-lg me-2">Quero meu site</a>
+          <a href="https://wa.me/5511971128269" target="_blank" class="btn btn-warning btn-lg">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- IMAGEM -->
+      <div class="col-md-6 mt-4 mt-md-0 text-center">
+        <img src="src/assets/img-website.jpg" 
+             class="img-fluid hero-img" 
+             alt="Mockup do site">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PROBLEMAS ================= -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Seu negócio pode vender mais</h2>
+
+    <div class="row mt-4 g-4">
+      <div class="col-md-3"><div class="card p-4 shadow-sm">Instagram sozinho não converte</div></div>
+      <div class="col-md-3"><div class="card p-4 shadow-sm">Clientes pedem informações repetidas</div></div>
+      <div class="col-md-3"><div class="card p-4 shadow-sm">Sem site, falta profissionalismo</div></div>
+      <div class="col-md-3"><div class="card p-4 shadow-sm">Seu negócio não aparece no Google</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="py-5 rosa-bg">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- IMAGEM -->
+      <div class="col-md-5 text-center mb-4 mb-md-0">
+        <img src="src/assets/logo-site.jpg" 
+             class="img-fluid sobre-img" 
+             alt="Sobre - Seu site, sua cara">
+      </div>
+
+      <!-- TEXTO -->
+      <div class="col-md-7 text-center text-md-start">
+        <h2>Sobre mim</h2>
+        <p class="mt-3">
+          Sou desenvolvedora Front-End e ajudo pequenos negócios a conquistarem uma presença digital elegante, clara e profissional.  
+          Crio sites humanizados que falam diretamente com o seu público e facilitam a sua venda — mesmo quando você não tem tempo para postar.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PACOTES ================= -->
+<section id="pacotes" class="py-5 bg-light">
+  <div class="container text-center">
+    <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Nossos Pacotes</h2>
+      <p class="text-muted">Escolha a melhor solução para o seu momento atual</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- PACOTE P -->
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-light">
+          <div class="card-body d-flex flex-column text-center">
+            <h3 class="card-title fw-bold">Pacote P</h3>
+            
+            <div class="bg-light p-2 rounded mb-3">
+              <small class="text-success fw-bold text-uppercase">Plano Fidelidade (12 meses)</small>
+              <p class="price fs-2 fw-bold mb-0">R$ 69<span class="fs-6">/mês</span></p>
+              <small class="text-muted">Taxa de ativação: R$ 100</small>
+            </div>
+
+            <div class="mb-3">
+              <small class="text-muted">Sem fidelidade: <strong>R$ 99/mês.</strong><br>Taxa de ativação <strong>R$ 250,00</strong></small><br>
+            </div>
+
+            <ul class="list-unstyled text-start flex-grow-1">
+              <li><i class="bi bi-check2-circle text-success"></i> Landing Page simples (1 página)</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Layout moderno, rápido e responsivo</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Botão WhatsApp</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
+              <li><i class="bi bi-check2-circle text-success"></i> 1 atualização mensal</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Manutenção básica</li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>Ideal para:</strong> Para quem precisa de um cartão de visitas online.</li>
+            </ul>
+<br><br>
+            <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Pacote%20P%20de%20Criação%20de%20Site.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100 mt-3">Quero o Pacote P</a>
+          </div>
+        </div>
+      </div>
+
+      <!--PACOTE M-->
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-light">
+          <div class="card-body d-flex flex-column text-center">
+            <h3 class="card-title fw-bold">Pacote M</h3>
+            
+            <div class="bg-light p-2 rounded mb-3">
+              <small class="text-success fw-bold text-uppercase">Plano Fidelidade (12 meses)</small>
+              <p class="price fs-2 fw-bold mb-0">R$ 129<span class="fs-6">/mês</span></p>
+              <small class="text-muted">Taxa de ativação: R$ 150</small>
+            </div>
+
+            <div class="mb-3">
+              <small class="text-muted">Sem fidelidade: <strong>R$ 170/mês.</strong><br>Taxa de ativação <strong>R$ 400,00</strong></small><br>
+            </div>
+
+            <ul class="list-unstyled text-start flex-grow-1">
+              <li><i class="bi bi-check2-circle text-success"></i> Landing Page (1 página)</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Até 3 páginas</li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>Google Meu Negócio</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>SEO Inicial (Busca Local)</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> Botão WhatsApp</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
+              <li><i class="bi bi-check2-circle text-success"></i> 2 atualização mensal</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Manutenção básica</li>
+            </ul>
+<br><br>
+            <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Pacote%20M%20de%20Criação%20de%20Site.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100 mt-3">Quero o Pacote M</a>
+          </div>
+        </div>
+      </div>   
+        
+    
+
+
+
+      <!-- PACOTE G -->
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title fw-bold">Pacote G</h3>
+            
+            <div class="bg-light p-2 rounded mb-3">
+              <small class="text-success fw-bold text-uppercase">Plano Fidelidade (12 meses)</small>
+              <p class="price fs-2 fw-bold mb-0">R$ 199<span class="fs-6">/mês</span></p>
+              <small class="text-muted">Taxa de ativação: R$ 200</small>
+            </div>
+
+            <div class="mb-3">
+              <small class="text-muted">Sem fidelidade: <strong>R$ 259/mês.</strong> Taxa de ativação <strong>R$ 500,00</strong></small><br >
+            </div>
+
+            <ul class="list-unstyled text-start">
+              <li><i class="bi bi-check2-circle text-success"></i> Landing Page completa</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Até 4 páginas</li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>Google Meu Negócio Pro</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>SEO Avançado</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> Vitrine de Produtos ou Portfólio</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Formulário de contato</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
+              <li><i class="bi bi-check2-circle text-success"></i> 4 atualizações mensais</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Manutenção padrão</li>
+            </ul>
+
+            <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Pacote%20G%20de%20Criação%20de%20Site.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100 mt-3">Quero o Pacote G</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACOTE GG -->
+      <div class="col-md-3">
+        <div class="card h-100 shadow-lg border-warning">
+          <div class="card-body">
+            <h3 class="card-title fw-bold text-warning">Pacote GG</h3>
+            
+            <div class="bg-light p-2 rounded mb-3">
+              <small class="text-success fw-bold text-uppercase">Plano Fidelidade (12 meses)</small>
+              <p class="price fs-2 fw-bold mb-0">R$ 249<span class="fs-6">/mês</span></p>
+              <small class="text-muted">Taxa de ativação: R$ 250</small>
+            </div>
+
+            <div class="mb-3">
+              <small class="text-muted">Sem fidelidade: <strong>R$ 359/mês.</strong><br> Taxa de ativação <strong>R$ 650,00</strong></small><br >
+            </div>
+            <ul class="list-unstyled text-start">
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>Catálogo Inteligente</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> <strong>Gestão via Planilha (Sheets)</strong></li>
+              <li><i class="bi bi-check2-circle text-success"></i> Carrinho de Pedidos p/ WhatsApp</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Google Meu Negócio</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Google Analytics (Relatórios)</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Hospedagem Inclusa</li>
+              <li><i class="bi bi-check2-circle text-success"></i> Suporte Prioritário</li>
+            </ul>
+
+            <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Pacote%20GG%20de%20Criação%20de%20Site.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-warning text-dark fw-bold w-100 mt-3">
+              Quero o Pacote GG
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARDÁPIO DIGITAL ================= -->
+<section id="cardapio" class="py-5">
+  <div class="container text-center">
+    <h2>Cardápio Digital</h2>
+    <p class="mt-3">A solução ideal para restaurantes, cafés, docerias e lanchonetes.</p>
+
+    <div class="row mt-4 g-4 d-flex align-items-stretch">
+
+      <!-- Simples -->
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm">
+          <h3>Cardápio Simples<br><span class="fs-5 text-muted">(Mesa e Balcão)</span></h3>
+          
+      <div class="bg-light p-2 rounded mb-3">
+        <small class="text-success fw-bold text-uppercase">Com Fidelidade</small>
+        <p class="price fs-2 fw-bold mb-0">R$ 19<span class="fs-6 text-muted">/mês</span></p>
+        <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
+      </div>
+
+        <div class="mb-3">
+          <small class="text-muted">Sem fidelidade: <strong>R$ 29/mês</strong><br> Taxa de ativação: <strong>R$ 50</strong></small>
+        </div>
+          <ul class="list-unstyled text-start flex-grow-1">
+            <li><i class="bi bi-check2-circle text-success"></i> Categorias organizadas</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Lista de itens + valores</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Sem fotos</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Sem botões de pedido</li>
+            <li><i class="bi bi-check2-circle text-success"></i> QR Code + Link</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Responsivo</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
+            <li><i class="bi bi-check2-circle text-success"></i> 1 atualização mensal</li>
+          </ul>
+
+          <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Cardápio%20Simples.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100">Quero o Cardápio Simples</a>
+        </div>
+      </div>
+
+      <!-- Completo -->
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-dark">
+          <h3>Cardápio Completo<br><span class="fs-5 text-muted">(Delivery)</span></h3>
+
+          <div class="bg-light p-2 rounded mb-3 border-start border-dark border-3">
+            <small class="text-success fw-bold text-uppercase">Com Fidelidade</small>
+            <p class="price fs-2 fw-bold mb-0">R$ 49<span class="fs-6 text-muted">/mês</span></p>
+            <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
+          </div>
+
+          <div class="mb-3">
+            <small class="text-muted">Sem fidelidade: <strong>R$ 69/mês</strong><br> Taxa de ativação: <strong>R$ 100</strong></small>
+          </div>
+
+          <ul class="list-unstyled text-start">
+            <li><i class="bi bi-check2-circle text-success"></i> <strong>Fotos dos produtos</strong></li>
+            <li><i class="bi bi-check2-circle text-success"></i> Botão “Pedir pelo WhatsApp”</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Destaques / Promoções</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Link para Bio/Compartilhamento</li>
+            <li><i class="bi bi-check2-circle text-success"></i> QR Code + Link</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Responsivo</li>
+            <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
+            <li><i class="bi bi-check2-circle text-success"></i> 4 atualização mensal</li>
+          </ul>
+
+          <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Cardápio%20Completo.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100">Quero o Cardápio Completo</a>
+        </div>
+      </div>
+
+      <!--Intilgente-->
+        <div class="col-md-4">
+          <div class="card h-100 p-4 shadow border-primary" style="border-width: 2px; background-color: #f8fbff;">
+            <div class="badge bg-primary mb-2 w-50 mx-auto">MAIS VENDIDO</div>
+              <h3>Cardápio Inteligente<br><span class="fs-4 text-primary">(Automoção de Pedidos)</span></h3>
+
+          
+
+              <li class="mt-2 p-2 bg-white rounded border-start border-primary border-4">
+                <i class="bi bi-whatsapp text-warning"></i> 
+                <strong>Gestão completa de cardápio semanal</strong><br>
+                <span class="small text-muted ms-4">Você não se preocupa com nada, eu atualizo tudo!</span>
+              </li>
+
+              <div class="bg-primary bg-opacity-10 p-2 rounded mb-3 border-start border-primary border-3">
+                <small class="text-primary fw-bold text-uppercase">Com Fidelidade</small>
+                <p class="price fs-2 fw-bold mb-0 text-primary">R$ 89<span class="fs-6 text-muted">/mês</span></p>
+                <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
+              </div>
+
+              <div class="mb-3">
+                <small class="text-muted">Sem fidelidade: <strong>R$ 119/mês</strong><br> Taxa de ativação: <strong>R$ 150</strong></small>
+              </div>
+
+              <p class="price fs-4 fw-bold mt-2 text-primary">R$ 89/mês</p> 
+              <ul class="list-unstyled text-start flex-grow-1">
+                <li><i class="bi bi-check2-circle text-primary"></i> <strong>Tudo do Plano Completo</strong></li>
+                <li><i class="bi bi-check2-circle text-primary"></i> <strong>Checkout Completo no Carrinho</strong></li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Nome, Endereço e Forma de Pagamento</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Lógica de "Prato do Dia" (Marmitarias)</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Seleção de tamanhos (P, M, G)</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Pedido formatado para impressão</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Atualizações semanais inclusas</li>
+              </ul>
+          
+
+              <a href="https://wa.me/5511971128269?text=Olá, me interessei no Cardápio Inteligente. É o que automatiza os pedidos, certo?" target="_blank" class="btn btn-primary w-100">Quero o Cardápio Inteligente</a>
+            </div>
+          </div>
+        </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2>Como funciona</h2>
+
+    <div class="row mt-4 g-4">
+      <div class="col-md-4"><div class="card p-4">1. Escolha seu plano</div></div>
+      <div class="col-md-4"><div class="card p-4">2. Envie o briefing</div></div>
+      <div class="col-md-4"><div class="card p-4">3. Eu crio seu site</div></div>
+      <div class="col-md-4"><div class="card p-4">4. Seu site vai ao ar</div></div>
+      <div class="col-md-4"><div class="card p-4">5. Atualizações mensais</div></div>
+      <div class="col-md-4"><div class="card p-4">6. Suporte direto comigo</div></div>
+    </div>
+  </div>
+</section>
+<!-- ================= DIFERENCIAL ================= -->
+<section class="py-5 rosa-bg">
+  <div class="container text-center">
+    <h2>Por que escolher meu trabalho?</h2>
+
+    <div class="row mt-4 g-4">
+      <div class="col-md-3"><div class="card p-4">Design humanizado e elegante</div></div>
+      <div class="col-md-3"><div class="card p-4">Sites focados em conversão</div></div>
+      <div class="col-md-3"><div class="card p-4">Manutenção inclusa</div></div>
+      <div class="col-md-3"><div class="card p-4">Suporte direto comigo</div></div>
+    </div>
+  </div>
+</section>
+<!-- ================= Depoimento ================= -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2>Depoimentos</h2>
+
+    <div class="row mt-4 g-4">
+      <div class="col-md-6"><div class="card p-4">“Serviço impecável. Meu site ficou exatamente como eu queria.” - Rosana Freitas</div></div>
+      <div class="col-md-6"><div class="card p-4">“Atendimento rápido e muito atencioso. Recomendo demais!” - João Paulo</div></div>
+    </div>
+  </div>
+</section>
+<!-- ================= PORTFÓLIO ================= -->
+<section id="portfolio" class="py-5 rosa-bg">
+  <div class="container text-center">
+
+    <h2>Portfólio</h2>
+    <p class="mt-2">Veja alguns dos meus últimos trabalhos.</p>
+
+    <div class="row mt-4 g-4">
+
+  <div class="col-md-4">
+    <div class="card p-3">
+      <img src="src/assets/img-academia.jpg" class="img-fluid rounded" alt="Projeto 01">
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card p-3">
+      <img src="src/assets/img-colegio-horizonte.jpg" class="img-fluid rounded" alt="Projeto 02">
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card p-3">
+      <img src="src/assets/card-da-vo.jpg" class="img-fluid rounded" alt="Projeto 03">
+    </div>
+  </div>
+
+</div>
+
+<a href="portfolio.html" class="btn btn-dark mt-4">Ver portfólio completo</a>
+ 
+    
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center">FAQ — Perguntas Frequentes</h2>
+
+    <div class="accordion mt-4" id="faq">
+
+      <!-- PERGUNTA 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Em quanto tempo meu site fica pronto?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            Entre 7 e 15 dias, dependendo do plano e do envio do seu conteúdo.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            O que está incluído na mensalidade?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Hospedagem, manutenção mensal, suporte e pequenas atualizações de conteúdo.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Preciso pagar domínio?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Sim, o domínio é pago separadamente (aprox. R$ 40–60/ano).
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+            Como funciona a manutenção mensal?
+          </button>
+        </h2>
+        <div id="faq4" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Você tem direito a ajustes, revisões simples e atualizações todo mês.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+            O site funciona bem no celular?
+          </button>
+        </h2>
+        <div id="faq5" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Sim! Todos os sites são responsivos e funcionam em qualquer dispositivo.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">
+            Como funciona o pagamento?
+          </button>
+        </h2>
+        <div id="faq6" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            A assinatura é paga mensalmente via Pix recorrente ou cartão.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 7 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq7">
+            Posso cancelar a assinatura?
+          </button>
+        </h2>
+        <div id="faq7" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Sim, após o período mínimo de fidelidade (6 meses).
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 8 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq8">
+            Se eu cancelar, fico com o site?
+          </button>
+        </h2>
+        <div id="faq8" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Como o site faz parte da assinatura, ele permanece ativo enquanto o plano estiver ativo.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 9 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq9">
+            O que preciso enviar para começar?
+          </button>
+        </h2>
+        <div id="faq9" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Logo, textos, fotos e informações básicas. E se não tiver tudo pronto, eu te ajudo!
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 10 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq10">
+            Você cria os textos do site?
+          </button>
+        </h2>
+        <div id="faq10" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Sim! Eu ajusto os textos para comunicar com clareza e foco em conversão.
+          </div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 11 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq11">
+            Posso pedir alterações depois do site pronto?
+          </button>
+        </h2>
+        <div id="faq11" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Claro! A manutenção mensal inclui revisões simples sem custo extra.
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= CTA FINAL ================= -->
+<section id="contato" class="py-5 text-center">
+  <div class="container">
+    <h2>Pronta para ter seu site profissional?</h2>
+    <p class="mt-2">Fale comigo e vamos começar ainda hoje.</p>
+    <a href="https://wa.me/5511971128269" target="_blank" class="btn btn-dark btn-lg mt-3">Falar no WhatsApp</a>
+  </div>
+</section>
+
+    <div id="footer"></div>
+
+
+</body>
+<script src="js/footer.js"></script>
+
+</html>

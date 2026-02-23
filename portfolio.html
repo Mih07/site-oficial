@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    
+    <link rel="stylesheet" href="src/styles/index.css">
+    
+    <title>Portfólio - Seu Site, Sua Cara</title>
+    <!-- FAVICON -->
+<link rel="icon" href="src/assets/logo-site.jpg" type="image/png" sizes="32x32">
+
+<!-- META DESCRIPTION -->
+<meta name="description" content="Criação de sites profissionais, landing pages e soluções digitais personalizadas. Desenvolvemos presença digital estratégica para marcas, profissionais e negócios. Solicite seu projeto.">
+
+<!-- SCHEMA MARKUP (SEO PROFISSIONAL) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Seu Site, Sua Cara",
+  "url": "https://www.seusitesuacara.com",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.seusitesuacara.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8948111503282096" crossorigin="anonymous"></script>
+
+<!-- AOS (animações ao rolar a página) -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX72Y2BHT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6TX72Y2BHT');
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Botão flutuante do WhatsApp -->
+<a id="btn-whatsapp-flutuante" 
+   href="https://wa.me/5511971128269?text=Ol%C3%A1!%20Quero%20Solicitar%20um%20Or%C3%A7amento."
+   target="_blank" 
+   class="whatsapp-flutuante"
+   onclick="gtag('event', 'lead_whatsapp', { 'lead_type': 'flutuante' });">
+  
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+       alt="whatsapp" 
+       style="width: 24px; margin-right: 8px;">
+  
+  Solicite seu orçamento!
+</a>
+
+    <!--Cabeçalho-->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm" style="background:#e9dcc4;">
+            <div class="container">
+
+                <!-- LOGO -->
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;">
+                    <img src="src/assets/logo-site.jpg" alt="logo" width="35" height="35" class="me-2 rounded">
+                    Seu site, sua cara
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHeader">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuHeader">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html" style="color:#4a3b2a;">Início</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#pacotes" style="color:#4a3b2a;">Pacotes</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#cardapio" style="color:#4a3b2a;">Cardápio Digital</a>
+                        </li><li class="nav-item">
+                            <a class="nav-link fw-semibold" href="portfolio.html" style="color:#4a3b2a;">Portfólio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="materiais.html" style="color:#4a3b2a;">Materiais</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="index.html#contato" style="color:#4a3b2a;">Contato</a>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center ms-3">
+                            <a href="https://www.instagram.com/seusitesuacara.digital?igsh=MWNpaWUzcmFoMXJwcQ%3D%3D&utm_source=qr" target="_blank" class="nav-link" style="font-size:24px; color:#2d2318;">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Botão WhatsApp -->
+                    <a href="https://wa.me/5511971128269" target="_blank" class="btn ms-3"
+                       style="background:#4a3b2a; color:#fff; border-radius:10px;">
+                       WhatsApp
+                    </a>
+
+                </div>
+            </div>
+        </nav>
+
+<!--Hero do Portfólio-->
+<section class="py-5 hero-bg text-center">
+    <div class="container">
+        <h1 class="hero-title">Portfólio de Serviços</h1>
+        <p class="hero-subtitle">Projetos desenvolvidos com foco em clareza, design moderno e resultados reais.</p>
+    </div>
+</section>
+
+
+
+
+<!-- FILTRO DE PROJETOS -->
+<section class="py-4 text-center">
+  <div class="container">
+
+    <div class="btn-group flex-wrap" role="group">
+      <button class="btn btn-dark filter-btn active" data-filter="all">
+        Todos
+      </button>
+
+      <button class="btn btn-outline-dark filter-btn" data-filter="site">
+        Sites
+      </button>
+
+      <button class="btn btn-outline-dark filter-btn" data-filter="cardapio">
+        Cardápios Digitais
+      </button>
+
+      <button class="btn btn-outline-dark filter-btn" data-filter="digital">
+        Soluções Digitais
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- 🌟 GRID DE PROJETOS -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- PROJETO 1 -->
+
+      <div class="col-md-4 portfolio-item" data-category="site">
+            <div class="card p-3 shadow-sm portfolio-card h-100">
+                <img src="src/assets/img-colegio-horizonte.jpg" class="img-fluid rounded" alt="Site para Escola">
+                <h5 class="mt-3 fw-bold">Site para Escola</h5>
+                <p class="text-muted">
+                Site institucional feito para fortalecer a presença digital da escola, com páginas de avisos, calendário, cardápio e matrículas.  
+                Design responsivo, organizado e pensado para facilitar o acesso das famílias.
+                </p>
+                <a href="https://mih07.github.io/colegio-horizonte/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+                     Ver Site
+                </a>
+                <a href="https://wa.me/5511971128269?text=Olá!%20Tenho%20interesse%20em%20um%20site%20para%20minha%20escola." 
+                class="btn btn-dark w-100 mt-auto">Quero algo assim
+                </a>
+            </div>
+        </div>
+
+
+<!-- PROJETO 2 -->
+      <div class="col-md-4 portfolio-item" data-category="cardapio">
+        <div class="card p-3 shadow-sm portfolio-card h-100" >
+          <img src="src/assets/card-boloscaseiros.jpg" class="img-fluid rounded" alt="Cardápio Digital">
+          <h5 class="mt-3 fw-bold">Cardápio Digital</h5>
+          <p class="text-muted"> Layout simples e elegante com fotos dos bolos, preços e botão direto para pedidos pelo WhatsApp.</p>
+          <a href="https://mih07.github.io/cardapio-digital/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver cardápio
+          </a>
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero um cardápio assim</a>
+        </div>
+      </div>
+
+      <!-- PROJETO 3 -->
+      <div class="col-md-4 portfolio-item" data-category="cardapio">
+        <div class="card p-3 shadow-sm portfolio-card h-100">
+          <img src="src/assets/card-da-vo.jpg" class="img-fluid rounded" alt="Cardápio Digital">
+          <h5 class="mt-3 fw-bold">Cardápio Digital</h5>
+          <p class="text-muted">Cardápio digital responsivo para marmitas e pratos do dia, com organização clara e botão de pedido pelo WhatsApp.
+    </p>
+          <a href="https://mih07.github.io/cardapio-digitalmarmitex/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver cardápio
+          </a>
+           <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero um cardápio assim</a>
+        </div>
+      </div>
+
+      <!-- PROJETO 4 -->
+      <div class="col-md-4 portfolio-item" data-category="site">
+        <div class="card p-3 shadow-sm portfolio-card h-100">
+          <img src="src/assets/img-academia.jpg" class="img-fluid rounded" alt="Projeto Academia">
+          <h5 class="mt-3 fw-bold">Site para Academia</h5>
+          <p class="text-muted">Site moderno com foco em captação de alunos e apresentação de planos.</p>
+          <a href="https://www.academiamkfitness.com/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver Site
+          </a>
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero algo assim</a>
+        </div>
+      </div>
+
+      <!-- PROJETO 5 -->
+      <div class="col-md-4 portfolio-item" data-category="site">
+        <div class="card p-3 shadow-sm portfolio-card h-100">
+          <img src="src/assets/img-seusitesuacara.jpg" class="img-fluid rounded" alt="Seu Site Sua Cara">
+          <h5 class="mt-3 fw-bold">Landing Page Profissional</h5>
+          <p class="text-muted">Página otimizada para conversão com layout humanizado.</p>
+          <a href=" https://mih07.github.io/Seu-site-sua-cara/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver Site
+          </a>
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero algo assim</a>
+        </div>
+      </div>
+
+       <!-- PROJETO 6 -->
+      <div class="col-md-4 portfolio--item" data-category="digital">
+        <div class="card p-3 shadow-sm portfolio-card h-100">
+          <img src="src/assets/cartao-digital.jpg" class="img-fluid rounded" alt="Cartao de visita digital">
+          <h5 class="mt-3 fw-bold">Cartão de Visita Digital</h5>
+          <p class="text-muted">Cartão de visita digital com botões interativos, QR Code, WhatsApp e versão NFC para aproximação.</p>
+          <a href="https://mih07.github.io/cartao-doce-raiz/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver cartão digital
+          </a>
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero algo assim</a>
+        </div>
+      </div>
+
+
+       <!-- PROJETO 7 -->
+      <div class="col-md-4 portfolio-item" data-category="cardapio">
+        <div class="card p-3 shadow-sm portfolio-card h-100">
+          <img src="src/assets/cardapio-doceraiz.jpg" class="img-fluid rounded" alt="Cardapio digital">
+          <h5 class="mt-3 fw-bold">Cardápio digital</h5>
+          <p class="text-muted"> Cardápio artesanal com fotos, descrição dos pães e seção de preços. Visual acolhedor e profissional.</p>
+          <a href="https://mih07.github.io/cardapio-digital-doce-raiz/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver cardápio
+          </a>
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero algo assim</a>
+        </div>
+      </div>
+
+      <!-- PROJETO 8 -->
+      <div class="col-md-4 portfolio-item" data-category="cardapio">
+        <div class="card p-3 shadow-sm portfolio-card h-100" >
+          <img src="src/assets/cardapio-boteco.jpg" class="img-fluid rounded" alt="Cardapio digital">
+          <h5 class="mt-3 fw-bold">Cardápio digital</h5>
+          <p class="text-muted"> Cardápio artesanal com fotos, descrição dos pães e seção de preços. Visual acolhedor e profissional.</p>
+          <a href="https://mih07.github.io/cardapio-boteco/" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+          Ver cardápio interativo
+          </a>
+
+          <a href="https://wa.me/5511971128269" class="btn btn-dark w-100">Quero algo assim</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= CTA FINAL ================= -->
+<section class="py-5 rosa-bg text-center">
+  <div class="container">
+    <h2 class="fw-bold">Quer um site profissional como esses?</h2>
+    <p class="mt-2">Entre em contato e vamos construir sua presença digital.</p>
+    <a href="https://wa.me/5511971128269" class="btn btn-dark btn-lg mt-3">Falar no WhatsApp</a>
+  </div>
+</section>
+
+    <div id="footer"></div>
+
+
+</body>
+<script src="js/footer.js"></script>
+<!--Js do filtro-->
+<script>
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const portfolioItems = document.querySelectorAll(".portfolio-item");
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+      // botão ativo
+      filterButtons.forEach(btn => btn.classList.remove("active"));
+      button.classList.add("active");
+
+      const filter = button.getAttribute("data-filter");
+
+      portfolioItems.forEach(item => {
+        const category = item.getAttribute("data-category");
+
+        if (filter === "all" || category === filter) {
+          item.style.display = "block";
+        } else {
+          item.style.display = "none";
+        }
+      });
+
+    });
+  });
+</script>
+
+
+</html>
