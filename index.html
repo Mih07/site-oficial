@@ -277,112 +277,16 @@
 </section>
 
 <!-- ================= CARDÁPIO DIGITAL ================= -->
-<section id="cardapio" class="py-5 bg-darktext-white">
-  <div class="container text-center">
-    <h2 class="fw-bold text-warning">Transforme seu atendimento com um Cardápio Digtal</h2>
-    <p class="mt-3 text-dark">Acabe com a troca de PDFs pesados ou impressões. Ofereça um <strong>Cardápio QR Code</strong> atualizável e focado em pedidos rápidos via WhatsApp.</p>
+<section id="cardapio" class="py-5" style="background-color: #fcf8f5;"> <div class="container text-center">
+    <span class="passo-numero mb-2 d-block" style="color: var(--detalhe-terroso); letter-spacing: 2px; font-weight: bold; font-size: 0.75rem;">SOLUÇÕES GASTRONÔMICAS</span>
+    <h2 class="fw-bold text-dark">Transforme seu atendimento com um Cardápio Digital</h2>
+    <p class="mt-3 text-muted">Acabe com a troca de PDFs pesados. Ofereça um <strong>Cardápio QR Code</strong> atualizável e focado em pedidos rápidos.</p>
 
-    <div class="row mt-4 g-4 d-flex align-items-stretch">
-
-      <!-- Simples -->
-      <div class="col-md-4">
-        <div class="card h-100 p-4 shadow-sm">
-          <h3>Cardápio Simples<br><span class="fs-5 text-muted">(Mesa e Balcão)</span></h3>
-          
-      <div class="bg-light p-2 rounded mb-3">
-        <small class="text-success fw-bold text-uppercase">Com Fidelidade</small>
-        <p class="price fs-2 fw-bold mb-0">R$ 19<span class="fs-6 text-muted">/mês</span></p>
-        <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
-      </div>
-
-        <div class="mb-3">
-          <small class="text-muted">Sem fidelidade: <strong>R$ 29/mês</strong><br> Taxa de ativação: <strong>R$ 50</strong></small>
+    <div id="airtable-cardapio" class="row mt-4 g-4 d-flex align-items-stretch text-start">
+        <div class="col-12 text-center text-muted">
+            <div class="spinner-border text-terroso" role="status"></div>
+            <p class="mt-2">Carregando cardápios...</p>
         </div>
-          <ul class="list-unstyled text-start flex-grow-1">
-            <li><i class="bi bi-check2-circle text-success"></i> Categorias organizadas</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Lista de itens + valores</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Sem fotos</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Sem botões de pedido</li>
-            <li><i class="bi bi-check2-circle text-success"></i> QR Code + Link</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Responsivo</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
-            <li><i class="bi bi-check2-circle text-success"></i> 1 atualização mensal</li>
-          </ul>
-
-          <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Cardápio%20Simples.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100">Quero o Cardápio Simples</a>
-        </div>
-      </div>
-
-      <!-- Completo -->
-      <div class="col-md-4">
-        <div class="card h-100 p-4 shadow-sm border-dark">
-          <h3>Cardápio Completo<br><span class="fs-5 text-muted">(Delivery)</span></h3>
-
-          <div class="bg-light p-2 rounded mb-3 border-start border-dark border-3">
-            <small class="text-success fw-bold text-uppercase">Com Fidelidade</small>
-            <p class="price fs-2 fw-bold mb-0">R$ 49<span class="fs-6 text-muted">/mês</span></p>
-            <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
-          </div>
-
-          <div class="mb-3">
-            <small class="text-muted">Sem fidelidade: <strong>R$ 69/mês</strong><br> Taxa de ativação: <strong>R$ 100</strong></small>
-          </div>
-
-          <ul class="list-unstyled text-start">
-            <li><i class="bi bi-check2-circle text-success"></i> <strong>Fotos dos produtos</strong></li>
-            <li><i class="bi bi-check2-circle text-success"></i> Botão “Pedir pelo WhatsApp”</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Destaques / Promoções</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Link para Bio/Compartilhamento</li>
-            <li><i class="bi bi-check2-circle text-success"></i> QR Code + Link</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Responsivo</li>
-            <li><i class="bi bi-check2-circle text-success"></i> Hospedagem inclusa</li>
-            <li><i class="bi bi-check2-circle text-success"></i> 4 atualização mensal</li>
-          </ul>
-
-          <a href="https://wa.me/5511971128269?text=Olá%2C%20me%20interessei%20no%20Cardápio%20Completo.%20Pode%20me%20passar%20mais%20informações%3F" target="_blank" class="btn btn-dark w-100">Quero o Cardápio Completo</a>
-        </div>
-      </div>
-
-      <!--Intilgente-->
-        <div class="col-md-4">
-          <div class="card h-100 p-4 shadow border-primary" style="border-width: 2px; background-color: #f8fbff;">
-            <div class="badge bg-primary mb-2 w-50 mx-auto">MAIS VENDIDO</div>
-              <h3>Cardápio Inteligente<br><span class="fs-4 text-primary">(Automoção de Pedidos)</span></h3>
-
-          
-
-              <li class="mt-2 p-2 bg-white rounded border-start border-primary border-4">
-                <i class="bi bi-whatsapp text-warning"></i> 
-                <strong>Gestão completa de cardápio semanal</strong><br>
-                <span class="small text-muted ms-4">Você não se preocupa com nada, eu atualizo tudo!</span>
-              </li>
-
-              <div class="bg-primary bg-opacity-10 p-2 rounded mb-3 border-start border-primary border-3">
-                <small class="text-primary fw-bold text-uppercase">Com Fidelidade</small>
-                <p class="price fs-2 fw-bold mb-0 text-primary">R$ 89<span class="fs-6 text-muted">/mês</span></p>
-                <small class="text-muted">Taxa de ativação: <strong>Grátis</strong></small>
-              </div>   
-
-              <div class="mb-3">
-                <small class="text-muted">Sem fidelidade: <strong>R$ 119/mês</strong><br> Taxa de ativação: <strong>R$ 150</strong></small>
-              </div>
-
-              <ul class="list-unstyled text-start flex-grow-1">
-                <li><i class="bi bi-check2-circle text-primary"></i> <strong>Tudo do Plano Completo</strong></li>
-                <li><i class="bi bi-check2-circle text-primary"></i> <strong>Checkout Completo no Carrinho</strong></li>
-                <li><i class="bi bi-check2-circle text-primary"></i> Nome, Endereço e Forma de Pagamento</li>
-                <li><i class="bi bi-check2-circle text-primary"></i> Lógica de "Prato do Dia" (Marmitarias)</li>
-                <li><i class="bi bi-check2-circle text-primary"></i> Seleção de tamanhos (P, M, G)</li>
-                <li><i class="bi bi-check2-circle text-primary"></i> Pedido formatado para impressão</li>
-                <li><i class="bi bi-check2-circle text-primary"></i> Atualizações semanais inclusas</li>
-              </ul>
-          
-
-              <a href="https://wa.me/5511971128269?text=Olá, me interessei no Cardápio Inteligente. É o que automatiza os pedidos, certo?" target="_blank" class="btn btn-primary w-100">Quero o Cardápio Inteligente</a>
-            </div>
-          </div>
-        </div>
-
     </div>
   </div>
 </section>
@@ -455,6 +359,8 @@
     </div>
   </div>
 </section>
+
+
 <!-- ================= PORTFÓLIO ================= -->
 <section id="portfolio" class="py-5">
   <div class="container text-center">
@@ -580,10 +486,13 @@
     <div id="footer"></div>
 
      
-    <script src="js/header.js"></script>
-    <script src="js/footer.js"></script>
-    <script src="js/quiz.js"></script>
-    <script src="js/pacotesite.js"></script>
+<script src="js/header.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/config.js"></script>
+<script src="js/pacotesite.js"></script>
+<script src="js/cardapio.js"></script>
+<script src="js/portfolio.js"></script>
 
 
 <div class="modal fade" id="pacoteModal" tabindex="-1" aria-hidden="true">

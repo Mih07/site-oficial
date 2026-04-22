@@ -1,8 +1,5 @@
 // js/portfolio.js
-
 // 1. CONFIGURAÇÕES INICIAIS
-const AIRTABLE_TOKEN = 'patSUC8yXrLc9DSm3.1fbbab4fb48e7ba2dc3a58aa5ecc9288d6c6a998e25689ff8de994b2ed23ca8c';
-const BASE_ID = 'appJcFsLtV1fF1WA0';
 const TABLE_NAME = 'Projetos';
 
 const container = document.getElementById('portfolio-container');
