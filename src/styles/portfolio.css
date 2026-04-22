@@ -1,0 +1,15 @@
+/* src/styles/index.css */
+
+/* Define uma altura máxima fixa para as imagens nos cards */
+.portfolio-card img {
+    height: 200px; /* Altere este valor para a altura que você achar melhor (ex: 180px, 220px) */
+    width: 100%;
+    object-fit: cover; /* ESSENCIAL! Corta a imagem (geralmente nas laterais ou topo/fundo) para preencher o espaço mantendo a proporção */
+    object-position: top center; /* Centraliza a imagem no container, priorizando o topo (importante para mostrar o celular) */
+    display: block;
+}
+
+/* Garante que o container arredondado não corte as bordas da imagem */
+.portfolio-card .portfolio-img-container {
+    overflow: hidden;
+}

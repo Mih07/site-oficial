@@ -161,6 +161,34 @@ section {
   padding: 60px 0;
 }
 
+.banner-ebooks {
+    background-color: #f9f7f5; /* Fundo suave para destacar a caixa branca */
+}
+
+.banner-ebooks .container > .row {
+    transition: transform 0.3s ease;
+}
+
+.banner-ebooks .container > .row:hover {
+    transform: translateY(-5px); /* Efeito suave de levante ao passar o mouse */
+}
+
+/* Ajuste para o botão do banner se destacar */
+.banner-ebooks .btn-premium {
+    background-color: #b58969 !important;
+    color: #fff !important;   
+    border: 2px solid var(--detalhe-terroso);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-ebooks .btn-premium:hover {
+    background-color: #a0765a;
+    color: var(--detalhe-terroso);
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(181,137,105, 0.4);
+    
+}
 /* Hero */
 .hero-title {
   font-size: 2.5rem;
@@ -182,4 +210,49 @@ footer a {
 }
 footer a:hover {
   color: var(--cor-destaque);
+}
+<!-- Quiz Modal -->
+
+  /* Estilo para o Modal do Quiz */
+  .modal-content { border-radius: 25px; border: none; }
+  .next-step-btn { border-radius: 10px; font-weight: bold; transition: 0.3s; }
+  .next-step-btn:hover { transform: scale(1.02); }
+  
+  
+  /* Botões das opções */
+  .quiz-option {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 10px;
+    background: #fff;
+    transition: 0.3s;
+  }
+  .quiz-option:hover { background: #fdf2f5; border-color: #f8bbd0; }
+  /* Centraliza o selo no modal */
+#selo-recompensa {
+  display: flex !important;
+  justify-content: center !important;
+  margin-bottom: 25px !important;
+  width: 100%;
+}
+
+/* O fundo branco arredondado */
+.selo-wrapper {
+  background-color: #ffffff !important;
+  padding: 5px !important;
+  border-radius: 50% !important; /* Faz o círculo perfeito */
+  border: 1px solid #eee !important;
+  display: inline-flex !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* A imagem agora GRANDE */
+.selo-wrapper img {
+  width: 130px !important; /* Aqui você controla o tamanho real */
+  height: 130px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important; /* Não deixa a imagem esticar */
 }

@@ -13,17 +13,23 @@ document.addEventListener("DOMContentLoaded", function () {
                             Criação de sites profissionais e cardápios digitais para pequenos negócios.
                             Design humanizado, assinatura mensal e manutenção inclusa.
                         </p>
+                        <p style="font-size:14px; opacity:0.6;">
+                            Desenvolvimento de sites personalizados em Itupeva com foco em performance e design exclusivo.
+                        </p>
                     </div>
 
                     <!-- LINKS RÁPIDOS -->
                     <div class="col-md-4 mb-4">
                         <h6 class="fw-bold">Links Rápidos</h6>
                         <ul class="list-unstyled mt-2">
-                            <li><a href="index.html" class="text-white text-decoration-none d-block mb-1">Início</a></li>
-                            <li><a href="#pacotes" class="text-white text-decoration-none d-block mb-1">Pacotes de Sites</a></li>
-                            <li><a href="cardapio.html" class="text-white text-decoration-none d-block mb-1">Cardápio Digital</a></li>
-                            <li><a href="#contato" class="text-white text-decoration-none d-block mb-1">Contato</a></li>
-                            <li><a href="portfolio.html" class="text-white text-decoration-none d-block mb-1">Portfólio</a></li>
+
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Início</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html#pacotes">Criação de Sites</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html#cardapio">Cardápio Digital</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="portfolio.html">Projetos</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="materiais.html">E-books & Guias</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html#faq">Dúvidas</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html#contato">Contato</a></li>
                         </ul>
                     </div>
 
@@ -45,6 +51,9 @@ document.addEventListener("DOMContentLoaded", function () {
                 <div class="text-center mt-3">
                     <p style="font-size:14px; opacity:0.8;">
                         © 2025 Seu site, sua cara — Todos os direitos reservados.
+                    </p>
+                    <p style="font-size:12px; opacity:0.6;">
+                        Desenvolvimento de sites personalizados em Itupeva com foco em performance e design exclusivo.
                     </p>
                 </div>
 
