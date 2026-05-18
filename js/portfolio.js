@@ -1,30 +1,40 @@
 // js/portfolio.js
 // 1. CONFIGURAÇÕES INICIAIS
 const TABLE_NAME = 'Projetos';
-
 const container = document.getElementById('portfolio-container');
 
-// 2. BUSCA DE DADOS (AIRTABLE)
+// 2. BUSCA DE DADOS (VIA API VERCEL)
 async function fetchProjects() {
-    const url = `https://api.airtable.com/v0/${BASE_ID}/${TABLE_NAME}?sort[0][field]=Nome&sort[0][direction]=asc`;
-    
+    // Agora usamos a rota segura que não expõe seu Token
+    const url = `https://site-oficial-pied-mu.vercel.app/api/airtable?tabela=${encodeURIComponent(TABLE_NAME)}`;
     try {
-        const response = await fetch(url, {
-            headers: { Authorization: `Bearer ${AIRTABLE_TOKEN}` }
-        });
+        const response = await fetch(url);
         
         if (!response.ok) throw new Error('Erro na resposta da rede');
         
         const data = await response.json();
-        renderProjects(data.records);
+        
+        if (data.records) {
+            // Ordenação alfabética manual (já que tiramos o parâmetro da URL do Airtable)
+            const recordsOrdenados = data.records.sort((a, b) => {
+                const nomeA = a.fields.Nome || "";
+                const nomeB = b.fields.Nome || "";
+                return nomeA.localeCompare(nomeB);
+            });
+
+            renderProjects(recordsOrdenados);
+        }
     } catch (error) {
         console.error('Erro ao carregar Airtable:', error);
-        container.innerHTML = '<p class="text-center">Erro ao carregar projetos. Verifique seu Token e a conexão.</p>';
+        if (container) {
+            container.innerHTML = '<p class="text-center">Erro ao carregar projetos. Por favor, tente novamente mais tarde.</p>';
+        }
     }
 }
 
 // 3. RENDERIZAÇÃO DOS CARDS
 function renderProjects(projects) {
+    if (!container) return;
     container.innerHTML = ''; 
 
     projects.forEach(project => {
@@ -33,8 +43,7 @@ function renderProjects(projects) {
         // Verifica se existe imagem na coluna 'Capa', senão usa a logo padrão
         const imgUrl = fields.Capa ? fields.Capa[0].url : 'src/assets/logo-site.jpg';
         
-        // LÓGICA DE CATEGORIAS AJUSTADA
-        // Mapeia o texto do Airtable para o data-filter do HTML
+        // LÓGICA DE CATEGORIAS MANTIDA
         let categoriaParaFiltro = "outros"; 
         const categoriaAirtable = fields.Categoria || "";
 
@@ -43,7 +52,6 @@ function renderProjects(projects) {
         } else if (categoriaAirtable === "Cardápio") {
             categoriaParaFiltro = "cardapio";
         } else if (categoriaAirtable === "Cartão Interativo") {
-            // Aqui faz a conexão com o data-filter="digital" do seu HTML
             categoriaParaFiltro = "digital";
         }
 

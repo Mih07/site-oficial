@@ -13,3 +13,6 @@
 .portfolio-card .portfolio-img-container {
     overflow: hidden;
 }
+#portfolio-container {
+    min-height: 800px; /* Ajuste conforme necessário */
+}

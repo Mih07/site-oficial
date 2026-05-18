@@ -7,24 +7,28 @@ let bootstrapModal;
 
 // 2. BUSCA DE DADOS
 async function fetchAirtableData() {
-    const url = `https://api.airtable.com/v0/${BASE_ID}/${encodeURIComponent(TABLE_NAME)}?sort%5B0%5D%5Bfield%5D=Preço+Fidelidade&sort%5B0%5D%5Bdirection%5D=asc`;
-
+    const url = `https://site-oficial-pied-mu.vercel.app/api/airtable?tabela=${encodeURIComponent(TABLE_NAME)}`;
     try {
-        const response = await fetch(url, {
-            headers: { Authorization: `Bearer ${AIRTABLE_TOKEN}` }
-        });
-
-        if (!response.ok) throw new Error('Falha na conexão com o Airtable');
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Falha na conexão');
 
         const data = await response.json();
-        pacotesData = data.records; // Armazena os dados globalmente
-        renderCards(pacotesData);
-    } catch (error) {
-        console.error("Erro ao carregar dados do Airtable:", error);
-        const container = document.getElementById('airtable-cards');
-        if(container) {
-            container.innerHTML = "<p class='text-center'>Erro ao carregar planos. Por favor, tente via WhatsApp.</p>";
+
+        if (data.records) {
+            // --- ADICIONE ESTA PARTE AQUI ---
+            // Ordena do menor preço para o maior
+            const pacotesOrdenados = data.records.sort((a, b) => {
+                const precoA = parseFloat(a.fields["Preço Fidelidade"]) || 0;
+                const precoB = parseFloat(b.fields["Preço Fidelidade"]) || 0;
+                return precoA - precoB; // Menor para o maior
+            });
+            // --------------------------------
+
+            pacotesData = pacotesOrdenados; 
+            renderCards(pacotesData);
         }
+    } catch (error) {
+        console.error("Erro:", error);
     }
 }
 
@@ -39,29 +43,39 @@ function renderCards(records) {
         const f = record.fields;
         const isDestaque = f["Destaque"] === true; 
 
-        const cardHtml = `
-            <div class="col-md-4 mb-3">
-                <div class="card h-100 shadow-sm ${isDestaque ? 'border-warning shadow-lg' : 'border-light'}" 
-                     style="border-radius: 20px; cursor: pointer; transition: 0.3s;" 
-                     onclick="abrirModal(${index})">
-                    <div class="card-body text-center p-3 d-flex flex-column justify-content-center">
-                        ${isDestaque ? '<span class="badge bg-warning text-dark mb-2 w-50 mx-auto" style="font-size: 0.6rem;">MAIS VENDIDO</span>' : ''}
-                        
-                        <h3 class="card-title fw-bold h6 mb-1">${f["Nome do Pacote"]}</h3>
-                        <p class="text-muted mb-2" style="font-size: 0.75rem;">${f["Slogan/Chamada"] || ''}</p>
-                        
-                        <div class="py-2 border-top border-bottom mb-3 bg-light rounded">
-                            <small class="d-block text-muted" style="font-size: 0.65rem; text-uppercase;">A partir de</small>
-                            <span class="fw-bold h4">R$ ${f["Preço Fidelidade"]}</span><small class="text-muted">/mês</small>
-                        </div>
+        // Puxa a imagem da coluna Attachments (mesmo padrão que usamos nos depoimentos)
+        let imagemUrl = 'https://via.placeholder.com/400x200?text=Projeto+Digital'; 
+        if (f["Attachments"] && f["Attachments"].length > 0) {
+            imagemUrl = f["Attachments"][0].url; 
+        }
 
-                        <button class="btn btn-sm ${isDestaque ? 'btn-warning' : 'btn-outline-dark'} w-100 mt-auto" style="border-radius: 10px;">
-                            Ver detalhes e contratar
-                        </button>
-                    </div>
+       const cardHtml = `
+    <div class="col-md-4 mb-3">
+        <div class="card h-100 shadow-sm ${isDestaque ? 'border-warning shadow-lg' : 'border-light'}" 
+             style="border-radius: 20px; cursor: pointer; transition: 0.3s;" 
+             onclick="abrirModal(${index})">
+            
+            <img src="${imagemUrl}" class="card-img-top" alt="${f["Nome do Pacote"]}" 
+                 style="border-top-left-radius: 20px; border-top-right-radius: 20px; height: 180px; object-fit: cover;">
+
+            <div class="card-body text-center p-3 d-flex flex-column justify-content-center">
+                ${isDestaque ? '<span class="badge bg-warning text-dark mb-2 w-50 mx-auto" style="font-size: 0.6rem;">MAIS VENDIDO</span>' : ''}
+                
+                <h3 class="card-title fw-bold h6 mb-1">${f["Nome do Pacote"]}</h3>
+                <p class="text-muted mb-2" style="font-size: 0.75rem;">${f["Slogan/Chamada"] || ''}</p>
+                
+                <div class="py-2 border-top border-bottom mb-3 bg-light rounded">
+                    <small class="d-block text-muted" style="font-size: 0.65rem; text-uppercase;">A partir de</small>
+                    <span class="fw-bold h4">R$ ${f["Preço Fidelidade"]}</span><small class="text-muted">/mês</small>
                 </div>
+
+                <button class="btn btn-sm ${isDestaque ? 'btn-warning' : 'btn-outline-dark'} w-100 mt-auto" style="border-radius: 10px;">
+                    Ver detalhes e contratar
+                </button>
             </div>
-        `;
+        </div>
+    </div>
+`;
         container.innerHTML += cardHtml;
     });
 }
