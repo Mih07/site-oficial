@@ -17,6 +17,17 @@ body {
   color: var(--cor-texto);
   font-family: "Poppins", "Inter", sans-serif;
 }
+.header {
+  /* O gradiente vai do verde -> amarelo -> azul */
+  background: linear-gradient(90deg, #009c3b 0%, #ffdf00 50%, #002776 100%);
+  padding: 1rem;
+  color: white; /* Para o texto ficar visível sobre o azul e verde */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  
+}
 
 /* Títulos */
 h1, h2, h3, h4, .title {

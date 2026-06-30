@@ -1,10 +1,10 @@
 document.addEventListener("DOMContentLoaded", function () { // Corrigido o parêntese aqui
     const header = `
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm" style="background:#e9dcc4;">
+        <nav class="navbar navbar-expand-lg navbar-light shadow-sm" style= "padding: 2rem; background: linear-gradient(90deg, #009c3b 0%, #ffdf00 50%, #002776 100%);">
             <div class="container">
 
-                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;">
-                    <img src="src/assets/logo-site.jpg" alt="Seu Site Sua Cara - Criação de Sites Profissionais" width="35" height="35" class="me-2 rounded">
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;" font-size: 1.5rem; text-decoration: none;">
+                    <img src="src/assets/logo-site.jpg" alt="Seu Site Sua Cara - Criação de Sites Profissionais" width="80" height="80" class="me-2 rounded">
                     Seu site, sua cara
                 </a>
 
