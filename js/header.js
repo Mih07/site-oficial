@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", function () { // Corrigido o parê
             <div class="container">
 
                 <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;" font-size: 1.5rem; text-decoration: none;">
-                    <img src="src/assets/logo-site.jpg" alt="Seu Site Sua Cara - Criação de Sites Profissionais" width="80" height="80" class="me-2 rounded">
+                    <img src="src/assets/logo-site.jpg" alt="Seu Site Sua Cara - Criação de Sites Profissionais" width="50" height="50" class="me-2 rounded">
                     Seu site, sua cara
                 </a>
 
