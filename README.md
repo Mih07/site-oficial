@@ -10,11 +10,11 @@ Soluções personalizadas para marmitarias, lanchonetes e deliveries com automa�
 
 ### 💼 Portfólio de Serviços
 Exibição de projetos realizados, incluindo sites institucionais, landing pages e catálogos interativos.
-- 📍 **Veja meus trabalhos:** [seusitesuacara.com/portfolio.html](https://seusitesuacara.com/portfolio.html)
+- 📍 **Veja meus trabalhos:** [seusitesuacara.com/portfolio.html](https://seusitesuacara.com.br/portfolio.html)
 
 ### 📚 Materiais e Infoprodutos
 Uma curadoria de ebooks estratégicos e guias práticos para ajudar empreendedores a crescerem seus negócios.
-- 📍 **Confira os materiais:** [seusitesuacara.com/materiais.html](https://seusitesuacara.com/materiais.html)
+- 📍 **Confira os materiais:** [seusitesuacara.com/materiais.html](https://seusitesuacara.com.br/materiais.html)
 
 ## 🛠️ Tecnologias Utilizadas
 - **Linguagens:** HTML5, CSS3, JavaScript (React/Vite).
@@ -26,7 +26,7 @@ Uma curadoria de ebooks estratégicos e guias práticos para ajudar empreendedor
 ## ✨ Sobre a Agência
 A **Seu Site Sua Cara** nasceu para democratizar o acesso à tecnologia. Não entregamos apenas sites, entregamos ferramentas que vendem e facilitam a operação diária do cliente.
 
-📍 **Acesse o site oficial:** [https://seusitesuacara.com](https://seusitesuacara.com/index.html)  
+📍 **Acesse o site oficial:** [https://seusitesuacara.com](https://seusitesuacara.com.br/index.html)  
 ✉️ **Contato:** Entre em contato diretamente pelo WhatsApp disponível no site.
 
 ---
