@@ -19,7 +19,7 @@ body {
 }
 .header {
   /* O gradiente vai do verde -> amarelo -> azul */
-  background: linear-gradient(90deg, #009c3b 0%, #ffdf00 50%, #002776 100%);
+  background: linear-gradient(90deg, #fff3a8 0%, #ffd7c7 40%, #f5acd9 70%, #e88ee5 100% );
   padding: 1rem;
   color: white; /* Para o texto ficar visível sobre o azul e verde */
   display: flex;

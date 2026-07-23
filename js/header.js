@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () { // Corrigido o parêntese aqui
     const header = `
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm" style= "padding: 2rem; background: linear-gradient(90deg, #009c3b 0%, #ffdf00 50%, #002776 100%);">
+        <nav class="navbar navbar-expand-lg navbar-light shadow-sm" style= "padding: 2rem; background: linear-gradient(90deg, #fff3a8 0%, #ffd7c7 40%, #f5acd9 70%, #e88ee5 100% );">
             <div class="container">
 
                 <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html" style="color:#4a3b2a;" font-size: 1.5rem; text-decoration: none;">
