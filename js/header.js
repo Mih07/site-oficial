@@ -62,6 +62,13 @@ document.addEventListener("DOMContentLoaded", function () { // Corrigido o parê
 
                 <li class="nav-item">
                     <a class="nav-link fw-semibold"
+                    href="sobre.html">
+                    Sobre nós
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold"
                     href="index.html#pacotes">
                     Sites
                     </a>
@@ -85,13 +92,6 @@ document.addEventListener("DOMContentLoaded", function () { // Corrigido o parê
                     <a class="nav-link fw-semibold"
                     href="portfolio.html">
                     Projetos
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link fw-semibold"
-                    href="materiais.html">
-                    E-books & Guias
                     </a>
                 </li>
 
